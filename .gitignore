@@ -1,0 +1,33 @@
+.DS_Store
+
+# Local editor files
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.temp
+
+# Local transcripts or exports generated during processing
+*.log
+
+# Local lecture source materials
+강의파일/
+강의voc/
+
+# Non-code lecture artifacts
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.xls
+*.xlsx
+*.csv
+*.mp3
+*.m4a
+*.wav
+*.mp4
+*.mov
+*.srt
+*.vtt

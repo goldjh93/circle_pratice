@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="최신 iOS 스타일로 정리한 바이브 코딩 포트폴리오 웹페이지"
+    />
+    <title>Jihyeong Lee | Vibe Coding Portfolio</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" data-header>
+      <a class="brand" href="#home" aria-label="홈으로 이동">
+        <span class="brand-mark">JL</span>
+        <span>Jihyeong Lee</span>
+      </a>
+
+      <nav class="site-nav" data-nav aria-label="주요 메뉴">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#process">Process</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <a class="header-cta" href="#contact">문의</a>
+        <button class="menu-button" type="button" data-menu-button aria-label="메뉴 열기">
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero section-shell" id="home" aria-labelledby="hero-title">
+        <div class="hero-copy-block">
+          <p class="eyebrow">Vibe Coding Portfolio</p>
+          <h1 id="hero-title">아이디어의 감각을 바로 만질 수 있는 웹 화면으로 바꿉니다.</h1>
+          <p class="hero-copy">
+            프롬프트, 콘텐츠 구조, 반응형 UI를 빠르게 연결해 수업 실습과 개인 포트폴리오에
+            바로 쓸 수 있는 웹 경험을 만듭니다.
+          </p>
+          <div class="hero-actions" aria-label="대표 이동">
+            <a class="button primary" href="#work">작업 보기</a>
+            <a class="button secondary" href="#process">과정 보기</a>
+          </div>
+        </div>
+
+        <div class="device-preview" aria-label="포트폴리오 미리보기">
+          <div class="preview-screen">
+            <img
+              src="assets/hero-workspace.png"
+              alt="노트북과 창작 도구가 놓인 밝은 작업 공간"
+            />
+            <div class="preview-glass-card">
+              <span>Current focus</span>
+              <strong>Portfolio UI</strong>
+              <p>콘텐츠가 먼저 읽히고, 조작은 가볍게 느껴지도록 정리합니다.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="summary section-shell reveal" aria-label="포트폴리오 요약">
+        <article>
+          <strong>3</strong>
+          <span>대표 작업 유형</span>
+        </article>
+        <article>
+          <strong>7일</strong>
+          <span>평균 MVP 설계</span>
+        </article>
+        <article>
+          <strong>1차</strong>
+          <span>바이브 코딩 실습</span>
+        </article>
+      </section>
+
+      <section class="work section-shell reveal" id="work" aria-labelledby="work-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Selected Work</p>
+            <h2 id="work-title">포트폴리오에 남길 작업만 선명하게.</h2>
+          </div>
+          <div class="filter-group" aria-label="프로젝트 필터">
+            <button class="filter-button active" type="button" data-filter="all">All</button>
+            <button class="filter-button" type="button" data-filter="web">Web</button>
+            <button class="filter-button" type="button" data-filter="ai">AI</button>
+            <button class="filter-button" type="button" data-filter="brand">Brand</button>
+          </div>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card" data-category="web">
+            <span class="project-type">Responsive Web</span>
+            <h3>Nova Studio Landing</h3>
+            <p>첫 화면의 가치 제안, 서비스 카드, 모바일 내비게이션까지 한 번에 검증한 랜딩 페이지.</p>
+            <div class="tag-row">
+              <span>HTML</span>
+              <span>CSS</span>
+              <span>UX</span>
+            </div>
+          </article>
+
+          <article class="project-card accent-card" data-category="ai">
+            <span class="project-type">AI Prototype</span>
+            <h3>Prompt Desk</h3>
+            <p>반복 프롬프트를 저장하고 결과를 비교하는 작은 업무 도구 콘셉트.</p>
+            <div class="tag-row">
+              <span>JavaScript</span>
+              <span>Prompting</span>
+              <span>Tooling</span>
+            </div>
+          </article>
+
+          <article class="project-card dark-card" data-category="brand">
+            <span class="project-type">Brand System</span>
+            <h3>Orbit Personal Kit</h3>
+            <p>개인 브랜드 문장, 색상, 섹션 규칙을 실제 콘텐츠로 교체하기 쉽게 정리한 웹 키트.</p>
+            <div class="tag-row">
+              <span>Identity</span>
+              <span>Content</span>
+              <span>Design</span>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills section-shell reveal" id="skills" aria-labelledby="skills-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Skills</p>
+            <h2 id="skills-title">작게 만들고, 읽기 좋게 다듬고, 바로 바꿀 수 있게 남깁니다.</h2>
+          </div>
+        </div>
+        <div class="skill-grid">
+          <article>
+            <span class="skill-icon">UI</span>
+            <h3>반응형 화면 구성</h3>
+            <p>데스크톱과 모바일에서 핵심 문장, 카드, 버튼의 읽는 순서를 다시 배치합니다.</p>
+          </article>
+          <article>
+            <span class="skill-icon">AI</span>
+            <h3>프롬프트 기반 제작</h3>
+            <p>아이디어를 화면 구조와 코드 단위로 쪼개 빠르게 첫 버전을 만듭니다.</p>
+          </article>
+          <article>
+            <span class="skill-icon">DOC</span>
+            <h3>콘텐츠 구조화</h3>
+            <p>수업 자료, VOC, 프로젝트 기록을 웹에 올리기 좋은 문장과 섹션으로 정리합니다.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="process section-shell reveal" id="process" aria-labelledby="process-title">
+        <div>
+          <p class="eyebrow">Process</p>
+          <h2 id="process-title">결과물을 먼저 보고, 필요한 만큼만 반복합니다.</h2>
+        </div>
+        <ol class="timeline">
+          <li>
+            <span>01</span>
+            <strong>목표 정리</strong>
+            <p>방문자가 처음 봐야 할 가치, 필요한 섹션, 제외할 내용을 먼저 결정합니다.</p>
+          </li>
+          <li>
+            <span>02</span>
+            <strong>빠른 구현</strong>
+            <p>HTML, CSS, JavaScript로 첫 화면과 핵심 인터랙션을 빠르게 만듭니다.</p>
+          </li>
+          <li>
+            <span>03</span>
+            <strong>콘텐츠 교체</strong>
+            <p>가상 문구를 실제 이력, 수업 기록, 프로젝트 설명으로 바꿔 완성도를 높입니다.</p>
+          </li>
+        </ol>
+      </section>
+
+      <section class="contact section-shell reveal" id="contact" aria-labelledby="contact-title">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2 id="contact-title">새로운 페이지의 핵심만 알려주세요.</h2>
+          <p>
+            실제 전송 기능은 없는 실습용 폼입니다. 이름과 메시지를 입력하면 화면에서 초안 준비 상태만 확인합니다.
+          </p>
+        </div>
+        <form class="contact-form">
+          <label>
+            이름
+            <input type="text" name="name" placeholder="홍길동" />
+          </label>
+          <label>
+            이메일
+            <input type="email" name="email" placeholder="hello@example.com" />
+          </label>
+          <label>
+            메시지
+            <textarea name="message" rows="4" placeholder="필요한 페이지나 분위기를 적어주세요."></textarea>
+          </label>
+          <button class="button primary" type="submit">메시지 초안 준비</button>
+          <p class="form-status" data-form-status aria-live="polite"></p>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>© 2026 Jihyeong Lee. Vibe Coding Portfolio.</p>
+      <a href="#home">맨 위로</a>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
