@@ -4,6 +4,11 @@
 .vscode/
 .idea/
 
+# Secrets / environment (never commit API keys)
+.env
+.env.*
+!.env.example
+
 # Temporary files
 *.tmp
 *.temp
