@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Open-Meteo API로 입력한 위치의 현재 날씨를 확인하는 순수 HTML, CSS, JavaScript 웹 페이지"
+    />
+    <title>지금 날씨 | Open-Meteo Weather</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="weather-app">
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Open-Meteo Weather</p>
+          <h1 id="page-title">도시 이름만 입력하면 지금 날씨가 바로 정리됩니다.</h1>
+          <p>
+            위치를 좌표로 바꾼 뒤 현재 기온, 체감 온도, 습도, 바람, 강수 상태를 한 번에
+            보여줍니다.
+          </p>
+        </div>
+
+        <form class="search-panel" data-weather-form>
+          <label for="location-input">위치</label>
+          <div class="search-row">
+            <input
+              id="location-input"
+              name="location"
+              type="search"
+              placeholder="예: 서울, 부산, Tokyo, New York"
+              autocomplete="off"
+              required
+            />
+            <button type="submit">날씨 보기</button>
+          </div>
+          <p class="status-message" data-status aria-live="polite"></p>
+        </form>
+      </section>
+
+      <section class="result-layout" aria-label="날씨 조회 결과">
+        <article class="current-card" data-current-card>
+          <div class="weather-visual" data-weather-visual aria-hidden="true">
+            <span class="sun-core"></span>
+            <span class="cloud cloud-one"></span>
+            <span class="cloud cloud-two"></span>
+            <span class="rain-line rain-one"></span>
+            <span class="rain-line rain-two"></span>
+            <span class="rain-line rain-three"></span>
+          </div>
+
+          <div class="current-summary">
+            <p class="eyebrow" data-location-label>위치를 입력해 주세요</p>
+            <h2 data-temperature>--°</h2>
+            <p data-weather-label>현재 날씨가 여기에 표시됩니다.</p>
+          </div>
+
+          <div class="meta-row">
+            <span data-local-time>--</span>
+            <span data-coordinate>--</span>
+          </div>
+        </article>
+
+        <aside class="detail-panel" aria-label="상세 날씨 정보">
+          <div class="detail-grid">
+            <article>
+              <span>체감 온도</span>
+              <strong data-apparent>--</strong>
+            </article>
+            <article>
+              <span>습도</span>
+              <strong data-humidity>--</strong>
+            </article>
+            <article>
+              <span>바람</span>
+              <strong data-wind>--</strong>
+            </article>
+            <article>
+              <span>강수량</span>
+              <strong data-precipitation>--</strong>
+            </article>
+            <article>
+              <span>구름량</span>
+              <strong data-cloud>--</strong>
+            </article>
+            <article>
+              <span>기압</span>
+              <strong data-pressure>--</strong>
+            </article>
+          </div>
+        </aside>
+      </section>
+
+      <section class="matches" aria-label="검색된 위치 후보">
+        <div class="section-title">
+          <p class="eyebrow">Location Matches</p>
+          <h2>비슷한 이름의 위치</h2>
+        </div>
+        <div class="match-list" data-match-list>
+          <p>검색하면 위치 후보가 표시됩니다.</p>
+        </div>
+      </section>
+
+      <section class="recommendation-panel" aria-labelledby="recommendation-title">
+        <div class="section-title">
+          <div>
+            <p class="eyebrow">AI Recommendation</p>
+            <h2 id="recommendation-title">오늘 어디로 놀러갈까요?</h2>
+          </div>
+          <button type="button" data-recommend-button disabled>추천 받기</button>
+        </div>
+        <div class="recommendation-result" data-recommendation-result>
+          <p>날씨를 조회한 뒤 현재 조건에 맞는 나들이 추천을 받을 수 있습니다.</p>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>

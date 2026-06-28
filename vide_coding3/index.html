@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ChatGPT 대화 데모</title>
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div>
+          <p class="eyebrow">OpenAI API</p>
+          <h1>ChatGPT 대화</h1>
+        </div>
+        <span class="status" id="status">대기 중</span>
+      </header>
+
+      <section class="chat-window" id="chatWindow" aria-live="polite">
+        <article class="message assistant">
+          <div class="avatar">G</div>
+          <div class="bubble">
+            안녕하세요. 무엇을 도와드릴까요?
+          </div>
+        </article>
+      </section>
+
+      <form class="composer" id="chatForm">
+        <textarea
+          id="messageInput"
+          rows="1"
+          placeholder="메시지를 입력하세요"
+          autocomplete="off"
+        ></textarea>
+        <button type="submit" id="sendButton">전송</button>
+      </form>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
